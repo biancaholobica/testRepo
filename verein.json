@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Bayern Munchen",
+    "stadt": "Munchen",
+    "spieler": [
+      {
+        "id": 1,
+        "name": "Thomas Müller",
+        "alter": 34,
+        "position": 3,
+        "markwert": 10000000.0
+      },
+      {
+        "id": 2,
+        "name": "Jamal Musiala",
+        "alter": 20,
+        "position": 3,
+        "markwert": 110000000.0
+      },
+      {
+        "id": 3,
+        "name": "Manuel Neuer",
+        "alter": 37,
+        "position": 1,
+        "markwert": 5000000.0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bayer Leverkusen",
+    "stadt": "Leverkusen",
+    "spieler": [
+      {
+        "id": 4,
+        "name": "Florian Wirtz",
+        "alter": 20,
+        "position": 3,
+        "markwert": 100000000.0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Arsenal",
+    "stadt": "Londra",
+    "spieler": [
+      {
+        "id": 5,
+        "name": "Kai Havertz",
+        "alter": 24,
+        "position": 4,
+        "markwert": 60000000.0
+      }
+    ]
+  }
+]

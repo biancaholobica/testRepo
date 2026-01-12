@@ -3,11 +3,11 @@ package org.example.model;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 public class Spieler {
-    @JsonProperty("Id") int id;
-    @JsonProperty("Name") String name;
-    @JsonProperty("Alter") int alter;
-    @JsonProperty("Position") int position;
-    @JsonProperty("Markwert") double markwert;
+    @JsonProperty("id") int id;
+    @JsonProperty("name") String name;
+    @JsonProperty("alter") int alter;
+    @JsonProperty("position") int position;
+    @JsonProperty("markwert") double markwert;
 
     public Spieler() {}
 
