@@ -72,11 +72,4 @@ public class VereinService {
                 .average()
                 .orElse(0.0);
     }
-
-    public double getAverageMaktwert(){
-        return sr.getAll().stream()
-                .mapToDouble(Spieler::getMarkwert)
-                .average()
-                .orElse(0.0);
-    }
 }
