@@ -1,0 +1,18 @@
+[
+  {
+    "Id": 1,
+    "Team1": "Deutschland",
+    "Team2": "Frankreich",
+    "Datum": "2024-06-14",
+    "Spielort": "München",
+    "Kapazität": "75000"
+  },
+  {
+    "Id": 2,
+    "Team1": "Spanien",
+    "Team2": "Italien",
+    "Datum": "2024-07-12",
+    "Spielort": "Munchen",
+    "Kapazität": "70000"
+  }
+]
